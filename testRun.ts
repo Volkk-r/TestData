@@ -491,3 +491,9 @@ const questionsByTest: Record<number, Question[]> = {
     },
   ],
 };
+export const testRuns: TestRun[] = tests.map((test) => ({
+  id: test.id,
+  title: test.title,
+  description: test.description,
+  questions: questionsByTest[test.id],
+}));
